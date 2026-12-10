@@ -5,6 +5,9 @@ API, die TV-Programmdaten einsammelt und über eine REST-Schnittstelle bereitste
 ## Tech Stack
 [Node.js / TypeScript]
 
+## Status
+Die API ist aktuell nicht deployt und läuft nur lokal.
+
 ## Funktionen
 - Liest TV-Programmdaten von Website aus
 - Liefert sie als JSON über eine API
